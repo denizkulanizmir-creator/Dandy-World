@@ -9,6 +9,6 @@
     "dev": "npm run watch & npm start"
   },
   "devDependencies": {
-    "typescript": "^5.3.0"
+    "typescript": "^7.0.2"
   }
 }
