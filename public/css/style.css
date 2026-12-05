@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 50% 0%, #2b1055, #0f0524 70%);
+  color: #f5e6c8;
+  font-family: "Georgia", serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#wrap { text-align: center; }
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 2.2rem;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ffd700, #ff6b35, #ffd700);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 18px rgba(255, 215, 0, 0.35);
+}
+
+canvas {
+  border: 3px solid #ffd700;
+  border-radius: 10px;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.25);
+  image-rendering: pixelated;
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #c9b8a8;
+  letter-spacing: 1px;
+}

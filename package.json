@@ -1,0 +1,14 @@
+{
+  "name": "zuppe-dunyasi",
+  "version": "1.0.0",
+  "description": "Züppe Dünyası - gelişmiş platform oyunu",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node server.js",
+    "dev": "npm run watch & npm start"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
