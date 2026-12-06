@@ -1,0 +1,11 @@
+# Bu dosya kod sahiplerini belirtir.
+# Her satır bir dosya veya klasör deseni ve ardından gelen sahip(ler)den oluşur.
+
+# Tüm depo için varsayılan sahip 
+* @denizkulanizmir-creator
+
+# Kaynak kodların sahibi
+/src/ @denizkulanizmir-creator
+
+# Oyunun arayüzü ve derlenmiş dosyaları
+/public/ @denizkulanizmir-creator
