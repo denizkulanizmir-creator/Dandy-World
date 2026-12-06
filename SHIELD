@@ -1,0 +1,34 @@
+# 🛡️ Not Worth It Shield (Değmez Kalkanı)
+
+## Bu Nedir?
+**Not Worth It Shield**, projeleri siber saldırılara karşı koruyan, tamamen mizahi ama bir o kadar da gerçekçi bir güvenlik kalkanıdır. Bu doküman, açık kaynak dünyasındaki herhangi bir projenin `README.md` veya güvenlik klasörüne gururla eklenebilir.
+
+## Neden Böyle Bir Kalkana İhtiyaç Duyuldu?
+Bir proje GitHub'da yayınlandığında, sistem bazen geliştiricilere "Hangi hash algoritmasını kullanacaksınız? (SHA-1 mi, yoksa daha güvenli olan SHA-256 mı?)" diye sorar. Teoride, 2017 yılında gerçekleşen efsanevi **SHAttered** saldırısı gibi devasa bir siber saldırı ile eski algoritmalar kırılabilir. 
+
+Peki böyle bir saldırı ne gerektirir? 
+* Milyonlarca dolarlık donanım.
+* 110 yıllık GPU hesaplama gücü.
+* Aylarca süren kesintisiz çalışma.
+
+Peki karşılığında ne kazanılır? 
+* Muhtemelen birkaç satır TypeScript, bir CSS dosyası ve hobi olarak yazılmış bir açık kaynak projesi.
+
+İşte tam bu noktada **Not Worth It Shield** devreye giriyor.
+
+## Kalkanın Çalışma Mantığı (Senaryo)
+Düşünün ki, çok kararlı ve bir o kadar da kafayı yemiş bir siber korsan, milyon dolarlık süper bilgisayarlarını kurdu. Aylarca uyumadı, Google'ın izinden giderek **SHAttered** saldırısını başarıyla kodladı. Projenin kilidini kırdı ve sisteme sızdı.
+
+Karşılığında ne elde etti? Projenin kaynak kodlarını!
+Sonra ne oldu? Masrafları ödeyemeyip sokaklara düştü:
+> *"Abi bi' 2 lira atar mısın? Milyon dolarlık saldırıyla bir şapkalı adamın zıplama kodunu çaldım ama banka hesabım eksiye düştü..."* 💸📉
+
+Çünkü siber korsanlar bile yatırımın geri dönüşüne (ROI) bakar. Proje zaten açık kaynaklı! İsteyen gelip `git clone` yapabilir. 
+
+## Sonuç
+Bu projede çalınacak bir banka şifresi, kripto cüzdanı veya devlet sırrı yok. Sadece insanların eğlenmesi, öğrenmesi ve üretmesi için yapılmış masum kodlar var. Bu yüzden siber korsanlar lütfen daha kârlı işlerle ilgilensin.
+
+**Sistem Durumu:** 🟢 Not Worth It Shield Aktif (Yenilmez).
+
+---
+*Not: Bu doküman herhangi bir açık kaynak projesinde kullanılmak üzere tasarlanmıştır. Kopyalayabilir, kendi projenize uyarlayabilirsiniz.*
